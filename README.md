@@ -1,5 +1,23 @@
 # ai-cakiem
 
+<!-- windows -->
+## Windows: cài và dùng trong ba bước
+
+1. **Tải** [cakiem-windows-amd64.exe](https://github.com/chonthieng/ai-cakiem/releases/latest/download/cakiem-windows-amd64.exe) (máy chip ARM thì lấy [bản arm64](https://github.com/chonthieng/ai-cakiem/releases/latest/download/cakiem-windows-arm64.exe)).
+2. **Bấm đúp** vào file vừa tải. Máy tự cài, không cần quyền quản trị. Thiếu Claude Code thì chương trình hỏi rồi cài giúp; chưa đăng nhập thì mở trang đăng nhập.
+3. Mở biểu tượng **cakiem** trên Desktop, chọn **Giao việc mới**, chọn thư mục, viết việc cần làm rồi bấm Enter.
+
+Giao xong có thể đóng cửa sổ hoặc tắt VS Code. Máy sẽ hiện thông báo khi việc xong, bị lỗi, hoặc khi Claude cần bạn trả lời; bấm vào thông báo để mở việc đó. Cần để máy bật: tắt máy hoặc để máy ngủ thì việc cũng dừng.
+
+Bản Windows đang là **bản thử**. Muốn giúp kiểm tra thì làm theo [hướng dẫn thử](https://github.com/chonthieng/ai-cakiem/blob/main/thu-cakiem-windows.md).
+
+Windows chặn file hoặc phần mềm diệt virus cảnh báo thì đừng tự bỏ qua, hãy báo IT. Gỡ: Settings → Apps → cakiem. Người quen dùng lệnh: `cakiem --help`.
+
+Phần còn lại của trang này nói về bản Linux.
+<!-- /windows -->
+
+## Linux
+
 `cakiem` chạy Claude Code nền trong tmux: giao việc xong có thể đóng SSH hoặc VS Code, việc vẫn chạy. Phiên dừng thì báo xong, lỗi hay đang chờ bạn; bạn xem, trả lời, nhắn thêm hoặc mở lại lúc nào cũng được.
 
 `cct` là tên gọi khác của `cakiem`, dùng như nhau.

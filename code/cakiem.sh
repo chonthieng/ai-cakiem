@@ -878,7 +878,9 @@ update_notice() {
   at=$(date -r "$f" +%s 2>/dev/null) || at=0
   if [ $(($(date +%s) - at)) -ge 86400 ]; then
     { mkdir -p "$STATE" && touch "$f"; } 2>/dev/null || return 0 # đánh dấu trước: mất mạng cũng chỉ thử 1 lần / ngày
+    trap '' HUP # terminal đóng ngay sau 'ls' thì tiến trình nền chết trước khi kịp setsid
     setsid "$SELF" _latest </dev/null >/dev/null 2>&1 &
+    trap - HUP
   fi
   new=$(head -n1 "$f" 2>/dev/null) || return 0
   [[ $new =~ ^[0-9]+(\.[0-9]+)+$ ]] && newer "$new" "$CAKIEM_VERSION" || return 0

@@ -8,7 +8,7 @@ Làm lần lượt từ trên xuống rồi gửi lại [phiếu kết quả](#p
 
 ## Chuẩn bị
 
-- File `cakiem-windows-amd64.exe` do người phụ trách gửi. Không lấy file này từ nguồn khác.
+- File [cakiem-windows-amd64.exe](https://github.com/chonthieng/ai-cakiem/releases/latest/download/cakiem-windows-amd64.exe). Bấm vào tên để tải, hoặc dùng file người phụ trách gửi. Không lấy từ nơi khác.
 - Tài khoản Claude bạn vẫn dùng.
 - Một thư mục trống: vào Documents, tạo thư mục mới tên `thu-cakiem`.
 
